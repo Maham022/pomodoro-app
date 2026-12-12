@@ -28,7 +28,7 @@ app.get('/', (req, res) => {
     <html>
       <body style="font-family: Arial; max-width: 600px; margin: 40px auto;">
 
-<h2>AI-Powered Collaborative Pomodoro & Study Tracker (v1.1 - Team Alpha Collab)</h2>
+<h2>AI-Powered Collaborative Pomodoro & Study Tracker (v1.2 - Team Alpha Collab)</h2>
         <input id="user" placeholder="Student Name" />
         <input id="topic" placeholder="Study Topic" />
         <input id="mins" type="number" value="25" />
