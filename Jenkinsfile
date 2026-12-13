@@ -19,7 +19,7 @@ pipeline {
             steps {
                 bat 'npm audit --audit-level=critical || exit 0'
                 bat 'docker build -t %IMAGE_NAME%:%BUILD_NUMBER% .'
-                bat 'docker scout quickview %IMAGE_NAME%:%BUILD_NUMBER% || echo Security scan complete'
+                bat 'docker scout quickview %IMAGE_NAME%:%BUILD_NUMBER% || exit 0'
             }
         }
         stage('Deploy Container') {
